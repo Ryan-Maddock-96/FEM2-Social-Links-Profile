@@ -1,0 +1,29 @@
+{
+    "socials": [
+        {
+            "id": 1,
+            "name": "GitHub",
+            "url": "github.com/jessicasmith"
+        },
+        {
+            "id": 2,
+            "name": "Frontend Mentor",
+            "url": "https://linkedin.com/in/jessicasmith"
+        },
+        {
+            "id": 3,
+            "name": "LinkedIn",
+            "url": "https://linkedin.com/in/jessicasmith"
+        },
+        {
+            "id": 4,
+            "name": "Twitter",
+            "url": "https://twitter.com/jessicasmith"
+        },
+        {
+            "id": 4,
+            "name": "Instagram",
+            "url": "https://twitter.com/jessicasmith"
+        }
+    ]
+}

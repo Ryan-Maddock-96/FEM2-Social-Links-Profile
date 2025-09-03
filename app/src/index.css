@@ -1,0 +1,36 @@
+@font-face {
+  font-family: 'Inter';
+  src: url('./assets/fonts/static/Inter-Regular.ttf');
+}
+
+@font-face {
+  font-family: 'Inter Bold';
+  src: url('./assets/fonts/static/Inter-Bold.ttf');
+}
+
+@font-face {
+  font-family: 'Inter SemiBold';
+  src: url('./assets/fonts/static/Inter-SemiBold.ttf');
+}
+
+* { 
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter';
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: hsl(0, 0%, 8%);
+  color: hsl(0, 0%, 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
